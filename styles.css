@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;800;900&display=swap');
+
+:root {
+--accenture-purple: #a100ff;
+--dark-gray: #1a1a1a;
+--light-bg: #fdfdfd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: 'Hanken Grotesk', sans-serif;
+background-color: var(--light-bg);
+color: var(--dark-gray);
+}
+
+p {
+line-height: 1.8;
+margin-bottom: 15px;
+}
+
+h1 { font-size: 42px; font-weight: 900; }
+h2 { font-size: 28px; margin-bottom: 20px; }
+h3 { font-size: 20px; margin-bottom: 10px; }
+
+nav {
+display: flex;
+justify-content: space-between;
+padding: 20px 40px;
+background: #fff;
+border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+font-weight: 800;
+}
+
+nav ul {
+display: flex;
+gap: 20px;
+list-style: none;
+}
+
+nav a {
+text-decoration: none;
+color: var(--dark-gray);
+}
+
+.hero {
+padding: 120px 40px;
+}
+
+.hero-content {
+display: flex;
+align-items: center;
+gap: 40px;
+margin-top: 40px;
+}
+
+.hero-text {
+flex: 1;
+}
+
+.hero-image img {
+width: 260px;
+border-radius: 12px;
+object-fit: cover;
+}
+
+.profile-mask {
+clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+}
+
+.section {
+padding: 80px 40px;
+max-width: 900px;
+margin: auto;
+}
+
+.line-accent {
+position: relative;
+padding-top: 20px;
+}
+
+.line-accent::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 50px;
+height: 4px;
+background: var(--accenture-purple);
+}
+
+.exec-grid {
+background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+background-size: 40px 40px;
+}
+
+.metric-card {
+border-top: 1px solid #e5e7eb;
+padding: 20px;
+margin-top: 20px;
+transition: 0.3s ease;
+}
+
+.metric-card:hover {
+border-top: 2px solid var(--accenture-purple);
+background: #fff;
+}
+
+.text-accenture {
+color: var(--accenture-purple);
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #f3f4f6;
+margin-top: 40px;
+}
+
+::selection {
+background-color: #f3e8ff;
+color: #581c87;
+}
+
+@media (max-width: 768px) {
+nav {
+flex-direction: column;
+align-items: center;
+}
+
+.hero-content {
+flex-direction: column;
+text-align: center;
+}
+
+.hero, .section {
+padding: 60px 20px;
+}
+
+.hero-image img {
+width: 200px;
+}
+}
